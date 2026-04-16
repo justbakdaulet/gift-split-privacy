@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Политика конфиденциальности · Gift/split</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&display=swap');
+    :root{
+      --paper:#F7F1E6; --ink:#1A1510; --ink-soft:#4E433A;
+      --accent:#C84B2D; --line:rgba(26,21,16,.14);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:'Geist',sans-serif;}
+    body{padding:64px 24px;}
+    main{max-width:680px;margin:0 auto;}
+    .brand{display:flex;align-items:center;gap:10px;margin-bottom:40px;font-family:'Instrument Serif',serif;font-size:22px;}
+    .brand .mark{width:28px;height:28px;border-radius:8px;background:var(--accent);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;}
+    .brand em{color:var(--accent);font-style:italic;}
+    h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;line-height:1.05;margin:0 0 6px;letter-spacing:-.01em;}
+    h1 em{color:var(--accent);font-style:italic;}
+    .sub{color:var(--ink-soft);font-size:14px;margin:0 0 40px;letter-spacing:.02em;}
+    h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:24px;margin:32px 0 10px;color:var(--accent);font-style:italic;}
+    p, li{font-size:16px;line-height:1.55;color:var(--ink);}
+    ul{padding-left:20px;}
+    code{font-family:'Geist Mono','SF Mono',monospace;font-size:14px;background:rgba(26,21,16,.06);padding:2px 6px;border-radius:4px;}
+    footer{margin-top:60px;padding-top:20px;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:13px;}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <div class="mark">※</div>
+      <div><em>gift</em>/split</div>
+    </div>
+
+    <h1><em>Политика</em> конфиденциальности</h1>
+    <p class="sub">Последнее обновление: 17 апреля 2026 г.</p>
+
+    <h2>Коротко</h2>
+    <p>
+      Расширение <strong>gift/split</strong> не собирает, не передаёт и не хранит
+      никаких персональных данных на удалённых серверах. Всё, что вы вводите,
+      остаётся на вашем устройстве.
+    </p>
+
+    <h2>Какие данные используются</h2>
+    <p>Расширение работает с минимумом информации, необходимой только для его функционирования:</p>
+    <ul>
+      <li>название события и предустановленный пресет;</li>
+      <li>количество получателей и подпись («женщин», «мужчин», «коллег», «человек»);</li>
+      <li>число скидывающихся;</li>
+      <li>позиции расчёта (название, цена, количество);</li>
+      <li>выбранная валюта (₸ / ₽ / $) и тема оформления (светлая / тёмная);</li>
+      <li>история сохранённых расчётов (до 50 последних).</li>
+    </ul>
+
+    <h2>Где хранятся данные</h2>
+    <p>
+      Исключительно в локальном хранилище браузера через API
+      <code>chrome.storage.local</code>. Это хранилище изолировано в вашем профиле
+      Chrome и не синхронизируется между устройствами (мы не используем
+      <code>chrome.storage.sync</code>).
+    </p>
+    <p>
+      Удалить все данные можно, удалив расширение или очистив данные расширения в
+      <code>chrome://extensions</code>.
+    </p>
+
+    <h2>Запрашиваемые разрешения</h2>
+    <ul>
+      <li><code>storage</code> — для локального сохранения состояния и истории.</li>
+    </ul>
+    <p>
+      Расширение <strong>не запрашивает доступ к сайтам</strong>, вкладкам,
+      истории браузера, содержимому страниц, камере, микрофону, геолокации или
+      любым другим источникам данных.
+    </p>
+
+    <h2>Сторонние сервисы и аналитика</h2>
+    <p>
+      <strong>Не используются.</strong> Расширение не обращается ни к каким
+      удалённым серверам, не загружает код извне, не содержит трекеров, рекламы,
+      A/B-тестов и телеметрии.
+    </p>
+
+    <h2>Передача данных третьим лицам</h2>
+    <p>
+      Данные никуда не передаются, так как никуда не отправляются. Функция
+      «Копировать итог» помещает текст в ваш системный буфер обмена — дальнейшее
+      его использование полностью в ваших руках.
+    </p>
+
+    <h2>Дети</h2>
+    <p>
+      Расширение не ориентировано специально на аудиторию младше 13 лет, но не
+      собирает никаких данных, способных идентифицировать кого-либо.
+    </p>
+
+    <h2>Изменения в политике</h2>
+    <p>
+      Если политика изменится (например, появится опциональная синхронизация),
+      обновлённая версия будет опубликована по тому же адресу, с изменённой датой.
+    </p>
+
+    <h2>Контакты</h2>
+    <p>
+      Вопросы, замечания, идеи: <a href="mailto:bakdauletdinislam@gmail.com">bakdauletdinislam@gmail.com</a>.
+    </p>
+
+    <footer>
+      gift/split — расширение для Google Chrome. Исходный код открыт, политика
+      действует в актуальной версии, распространяемой через Chrome Web Store.
+    </footer>
+  </main>
+</body>
+</html>
